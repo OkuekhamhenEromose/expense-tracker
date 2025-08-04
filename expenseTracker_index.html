@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="expenseTracker_styles.css">
+    <title>EXPENSETRACKER</title>
+</head>
+
+<body>
+    <!-- <div class="container">
+        <div class="ledger">
+            <h2>income expense tracker</h2>
+            <h4>your balance</h4>
+            <h1 id="balance">$0.00</h1>
+            <div class="inc-exp-container">
+                <div class="inc-amt">
+                    <h2>income</h2>
+                    <p id="inc">$0.00</p>
+                </div>
+                <div class="exp-amt">
+                    <h2>income</h2>
+                    <p id="exp">$0.00</p>
+                </div>
+            </div>
+            <form action="#" id="form">
+                <label for="desc">
+                    <input type="text" name="description" placeholder="enter description" id="desc">
+                </label>
+                <label for="amount">
+                    <input type="text" name="amount" placeholder="enter amount" id="amount">
+                </label>
+            </form>
+            <button type="submit" class="btn">add transaction</button>
+        </div>
+        <div class="transaction">
+            <h1>transaction details</h1>
+            <ul id="trans">
+                <li class="inc">insurance
+                    <span>-100</span>
+                    <button class="btn-del">x</button>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+
+
+
+ -->
+
+
+    <div class="container">
+        <div class="ledger">
+            <h2>Income Expense Tracker</h2>
+            <h4>Your Balance</h4>
+            <h1 id="balance">$ 0.00</h1>
+            <div class="inc-exp-container">
+                <div class="inc">
+                    <h4>Income</h4>
+                    <p id="inc-amt">$ 0.00</p>
+                </div>
+                <div class="exp">
+                    <h4>Expense</h4>
+                    <p id="exp-amt">$ 0.00</p>
+                </div>
+            </div>
+            <form action="#" id="form">
+                <div class="form-control">
+                    <label for="desc">Description</label>
+                    <input type="text" name="desc" placeholder="Enter Description" id="desc">
+                </div>
+                <div class="form-control">
+                    <label for="amount">Amount</label>
+                    <input type="number" name="amount" placeholder="Enter Amount" id="amount">
+                </div>
+                <button type="submit" class="btn">Add Transaction</button>
+            </form>
+        </div>
+        <div class="transaction">
+            <h3>Transaction details</h3>
+            <ul class="trans" id="trans">
+                <!-- <li class="exp">Insurance
+                    <span>-1500</span>
+                    <button class="btn-del">x</button>
+                </li>
+                <li class="inc">Clothing
+                    <span>+500</span>
+                    <button class="btn-del">x</button>
+                </li>
+                <li class="exp">Food
+                    <span>-1000</span>
+                    <button class="btn-del">x</button>
+                </li> -->
+            </ul>
+        </div>
+    </div>
+    <script src="expenseTracker_script.js"></script>
+</body>
+
+</html>
